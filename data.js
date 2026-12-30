@@ -637,14 +637,14 @@ window.CRAFTY_COOKIE_DATA = {
     {
       img: "assets/img/g03-highland-cow-cake.webp",
       title: "Sculpted Highland Cow Cake",
-      caption: "Hand-piped shaggy brown Highland cow cake finished with a pink floral bow on top.",
+      caption: "Hand-piped shaggy brown Highland cow cake finished with a pink fondant flower on top.",
       group: "sculpted",
       aspect: "square"
     },
     {
       img: "assets/img/g01-bridal-gown-cake.webp",
-      title: "Bridal Gown Tiered Cake",
-      caption: "Ruffled white bridal dress silhouette with a blush waist bow, floral updo topper, and pastel roses.",
+      title: "Bridal Gown Cake",
+      caption: "Ruffled white bridal dress silhouette with a white waist bow, floral updo topper, and pastel roses.",
       group: "tiered",
       aspect: "tall"
     },
@@ -687,7 +687,7 @@ window.CRAFTY_COOKIE_DATA = {
       img: "assets/img/g11-rainbow-rosette-cake.webp",
       title: "Pastel Rainbow Rosette Cake",
       caption: "Mint, yellow, peach, and lavender buttercream rosettes topped with a butterfly birthday topper.",
-      group: "tiered",
+      group: "treats",
       aspect: "square"
     },
     {

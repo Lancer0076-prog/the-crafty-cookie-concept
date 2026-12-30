@@ -16,7 +16,7 @@
   --rose-hover: #973D53;
   --rose-ink: #7F2F43;
   --butter: #F4D884;
-  --honey: #A9721D;
+  --honey: #8A5A10;
   --sage: #486653;
   --sage-soft: #EEF4F0;
   --walnut: #33201B;
@@ -523,6 +523,7 @@ input {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
+  object-position: center 22%;
 }
 
 .hero-card--sub figcaption {
@@ -569,6 +570,10 @@ input {
 /* Shared Section Styling */
 .section {
   padding: 74px 0;
+}
+
+section[id] {
+  scroll-margin-top: 86px;
 }
 
 .section--white {
@@ -639,12 +644,9 @@ input {
 
 .category-tabs {
   display: flex;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   gap: 8px;
-  overflow-x: auto;
-  padding-bottom: 8px;
-  scrollbar-width: thin;
-  -webkit-overflow-scrolling: touch;
+  padding-bottom: 4px;
 }
 
 .cat-tab {
@@ -931,7 +933,7 @@ input {
 
 .tasting-sheet__grid {
   display: grid;
-  grid-template-columns: 1fr 1fr 0.95fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 0.95fr);
   gap: 32px;
   align-items: start;
 }
@@ -1093,6 +1095,7 @@ input {
   width: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
+  object-position: center 22%;
   transition: transform 0.35s ease;
 }
 
@@ -1613,7 +1616,7 @@ input {
   .hero__grid { grid-template-columns: 1fr; gap: 32px; }
   .hero__seal { top: -16px; right: 10px; width: 82px; height: 82px; }
   .tasting-sheet { padding: 28px 22px; }
-  .tasting-sheet__grid { grid-template-columns: 1fr 1fr; }
+  .tasting-sheet__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .tasting-col--card { grid-column: 1 / -1; }
   .gallery-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .reviews-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1622,9 +1625,24 @@ input {
   .faq-wrap { grid-template-columns: 1fr; gap: 20px; }
 }
 
+@media (max-width: 768px) {
+  .category-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 8px;
+    scrollbar-width: thin;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
 @media (max-width: 680px) {
   body { padding-bottom: 72px; }
   .container { padding: 0 16px; }
+  .bakery-notice__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
   .header__actions .btn { display: none; }
   .hero { padding-top: 26px; }
   .hero__facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1633,7 +1651,10 @@ input {
   .section { padding: 52px 0; }
   .menu-grid { grid-template-columns: 1fr; gap: 16px; }
   .search-box { width: 100%; min-width: 0; }
-  .tasting-sheet__grid { grid-template-columns: 1fr; }
+  .tasting-sheet { padding: 22px 14px; }
+  .tasting-sheet__grid { grid-template-columns: minmax(0, 1fr); }
+  .tasting-col--card { padding: 18px 14px; }
+  .btn--full { white-space: normal; text-align: center; }
   .flavor-list { grid-template-columns: 1fr; }
   .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   .reviews-grid { grid-template-columns: 1fr; }

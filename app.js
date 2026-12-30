@@ -79,6 +79,10 @@
       const btn = e.target.closest("[data-filter]");
       if (!btn) return;
       state.quickFilter = btn.getAttribute("data-filter");
+      if (state.quickFilter === "gf" && state.category !== "all" && state.category !== "gluten-free") {
+        state.category = "all";
+        renderCategoryTabs();
+      }
       quickFiltersEl.querySelectorAll(".filter-chip").forEach((c) => {
         c.classList.toggle("is-active", c === btn);
       });
